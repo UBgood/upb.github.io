@@ -4,3 +4,23 @@ plugins:
 
 title: Ushana Bandyopadhyay
 description: Cryptography, Privacy rights, etc. 
+
+# Required by the theme – the page breaks without these
+theme_base: "dark"           # or "light"
+highlighter_theme: monokai
+theme_switch: on
+
+# Turn these on later once you add content for them
+blog: off
+avatar: off
+
+collections:
+  dropdown:
+    output: true
+  items:
+    output: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
