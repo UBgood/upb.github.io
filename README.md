@@ -1,11 +1,12 @@
 
+
 # Ushana Bandyopadhyay
 
 ## Cryptography, Privacy Rights Activism, etc.
 
 
-### Professional Contacts 
-
+### Contact
+personal email: [ushanab98@protonmail.com](mailto:ushanab98@protonmail.com)\
 work emails: 
 - [u.bandyopadhyay@eu.denso.com](mailto:u.bandyopadhyay@eu.denso.com)
 - [ushana.bandyopadhyay@mpi-sp.org](mailto:ushana.bandyopadhyay@mpi-sp.org)
