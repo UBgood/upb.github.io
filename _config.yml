@@ -1,6 +1,8 @@
 # Useful links
 github_username: "UBgood"
 linkedin_id: "linkedin.com/in/ushana-b-03721b144"
+email:"ushanab98@protonmail.com"
+
 
 # Theme
 # theme: jekyll-theme-potato-hacker                 # Uncomment this
@@ -10,7 +12,7 @@ theme_base: "dark"       # Theme palette (light | dark)
 theme_switch: on         # Show color switch (on | off)
 
 # Extra settings
-blog: on                 # Show blog tag and post list (on | off)
+blog: off                 # Show blog tag and post list (on | off)
 avatar: on               # Show avatar (on | off)
 avatar_image: "./avatar.png"  # Path to avatar image
 #avatar_description: "My name is Popotato and I'm a HACKER."
