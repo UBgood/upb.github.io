@@ -1,0 +1,6 @@
+remote_theme: luxedo/jekyll-theme-potato-hacker
+plugins:
+  - jekyll-remote-theme
+
+title: Ushana Bandyopadhyay
+description: Cryptography, Privacy rights, etc. 
