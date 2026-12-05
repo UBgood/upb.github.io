@@ -20,8 +20,8 @@ highlighter_theme: monokai  # Theme of the syntax_highlighter [base16 |
                             # colorful | github | gruvbox | molokai |
                             # monokai | pastie | thankful_eyes | tulip ]
 toolbar_priority:        # Order of the items in the toolbar (except for blog and home)
-  - About
-  - Fight for Privacy
+  - Readme
+  - fightForPrivacy
 
 # Collections
 collections:
