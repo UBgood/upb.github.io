@@ -6,10 +6,10 @@
 
 
 ### Contacts 
-personal email: ushanab98@protonmail.com\
+personal email: [ushanab98@protonmail.com](mailto:ushanab98@protonmail.com)\
 work emails: 
-- u.bandyopadhyay@denso.com
-- ushana.bandyopadhyay@mpi-sp.org
+- [u.bandyopadhyay@eu.denso.com](mailto:u.bandyopadhyay@eu.denso.com)
+- [ushana.bandyopadhyay@mpi-sp.org](mailto:ushana.bandyopadhyay@mpi-sp.org)
 
 orcid: [0009-0002-0603-9515](https://orcid.org/0009-0002-0603-9515)
 
